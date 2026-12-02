@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="#f4f3ef" font-family="ui-monospace,Consolas,monospace">
+  <rect x="1" y="1" width="398" height="258" rx="8" stroke-opacity=".35"/>
+  <path d="M1 26h398" stroke-opacity=".35"/>
+  <circle cx="16" cy="13.5" r="3.5" fill="#f4f3ef" fill-opacity=".5" stroke="none"/>
+  <circle cx="28" cy="13.5" r="3.5" fill="#f4f3ef" fill-opacity=".3" stroke="none"/>
+  <circle cx="40" cy="13.5" r="3.5" fill="#f4f3ef" fill-opacity=".15" stroke="none"/>
+  <text x="200" y="17" fill="#f4f3ef" fill-opacity=".6" stroke="none" font-size="9" text-anchor="middle">dojo / alumnos</text>
+  <rect x="1" y="26" width="86" height="232" fill="#f4f3ef" fill-opacity=".05" stroke="none"/>
+  <g fill="#f4f3ef" stroke="none" font-size="9">
+    <text x="16" y="50" fill-opacity=".95">Alumnos</text>
+    <text x="16" y="72" fill-opacity=".5">Pagos</text>
+    <text x="16" y="94" fill-opacity=".5">Clases</text>
+    <text x="16" y="116" fill-opacity=".5">Reportes</text>
+  </g>
+  <rect x="8" y="41" width="3" height="12" fill="#f4f3ef" stroke="none"/>
+  <g font-size="8" stroke="none" fill="#f4f3ef" fill-opacity=".45">
+    <text x="104" y="50">ALUMNO</text>
+    <text x="214" y="50">CINTURÓN</text>
+    <text x="300" y="50">CUOTA</text>
+  </g>
+  <path d="M104 58h282" stroke-opacity=".2"/>
+  <path d="M104 88h282M104 118h282M104 148h282" stroke-opacity=".1"/>
+  <g stroke="none" fill="#f4f3ef" font-size="8">
+    <circle cx="112" cy="74" r="7" fill-opacity=".25"/><rect x="126" y="70" width="64" height="7" rx="3.5" fill-opacity=".8"/>
+    <rect x="214" y="70" width="40" height="7" rx="1"/>
+    <rect x="300" y="66" width="52" height="16" rx="8" fill-opacity=".9"/><text x="326" y="77" fill="#161616" text-anchor="middle">pagado</text>
+
+    <circle cx="112" cy="104" r="7" fill-opacity=".25"/><rect x="126" y="100" width="52" height="7" rx="3.5" fill-opacity=".8"/>
+    <rect x="214" y="100" width="40" height="7" rx="1" fill-opacity=".55"/>
+    <rect x="300" y="96" width="52" height="16" rx="8" fill-opacity=".9"/><text x="326" y="107" fill="#161616" text-anchor="middle">pagado</text>
+
+    <circle cx="112" cy="134" r="7" fill-opacity=".25"/><rect x="126" y="130" width="70" height="7" rx="3.5" fill-opacity=".8"/>
+    <rect x="214" y="130" width="40" height="7" rx="1" fill-opacity=".3"/>
+    <text x="326" y="137" fill-opacity=".8" text-anchor="middle">pendiente</text>
+
+    <circle cx="112" cy="164" r="7" fill-opacity=".25"/><rect x="126" y="160" width="46" height="7" rx="3.5" fill-opacity=".8"/>
+    <rect x="214" y="160" width="40" height="7" rx="1" fill-opacity=".15"/>
+    <rect x="300" y="156" width="52" height="16" rx="8" fill-opacity=".9"/><text x="326" y="167" fill="#161616" text-anchor="middle">pagado</text>
+  </g>
+  <rect x="300.5" y="126.5" width="51" height="15" rx="7.5" stroke-opacity=".7"/>
+  <g stroke-linecap="round" stroke-linejoin="round" transform="translate(150 218)">
+    <path d="M-40 0h80" stroke-width="9" stroke-opacity=".25"/>
+    <path d="M-9 -7l9 7-9 7M9 -7l-9 7 9 7" stroke-width="2"/>
+    <path d="M-4 6l-12 26M4 6l12 26" stroke-width="6" stroke-opacity=".55"/>
+  </g>
+  <g fill="#f4f3ef" stroke="none" font-size="9" transform="translate(240 206)">
+    <text fill-opacity=".45">COBRADO ESTE MES</text>
+    <text y="26" font-size="20">$ 412.000</text>
+  </g>
+</svg>
