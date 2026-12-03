@@ -25,7 +25,7 @@ export default function Projects() {
           </div>
           <p
             aria-hidden="true"
-            className="mb-[clamp(24px,5vh,48px)] whitespace-nowrap font-mono text-[13px] text-muted"
+            className="mb-[clamp(24px,5vh,48px)] whitespace-nowrap font-mono text-[13px] text-muted max-md:hidden"
           >
             {pad(profile.projects.length)} proyectos
           </p>

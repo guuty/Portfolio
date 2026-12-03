@@ -31,7 +31,7 @@ export default function Contact() {
                   <a
                     href={link.url}
                     {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                    className="inline-flex items-baseline gap-3.5 border-b border-ivory/30 pb-1.5 text-[clamp(20px,2.2vw,32px)] tracking-[-0.02em] transition-colors duration-400 hover:border-ivory"
+                    className="inline-flex items-baseline gap-3.5 border-b border-ivory/30 pb-1.5 text-[clamp(20px,2.2vw,32px)] tracking-[-0.02em] transition-colors duration-400 hover:border-ivory max-md:text-[17px]"
                   >
                     <small className="font-mono text-xs opacity-60">{link.label}</small>
                     <span>
