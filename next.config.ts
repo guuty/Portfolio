@@ -2,6 +2,10 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   /* config options here */
+  images: {
+    // Calidades permitidas para next/image (por seguridad, solo las que usamos)
+    qualities: [75, 90],
+  },
   experimental: {
     agentFeedback: true,
   },

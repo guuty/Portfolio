@@ -67,14 +67,15 @@ export const profile: Profile = {
   },
 
   skills: [
-    { group: "Lenguajes", items: ["Python", "C#", "C++", "SQL", "JavaScript", "HTML", "CSS"] },
-    { group: "Frameworks", items: ["Django", "Pandas", "NumPy", "Bootstrap"] },
+    { group: "Lenguajes", items: ["Python", "C#", "C++", "SQL", "JavaScript", "TypeScript", "HTML", "CSS"] },
+    { group: "Frameworks", items: ["Django", "React", "Next.js", "Tailwind CSS", "Pandas", "NumPy", "Bootstrap"] },
     { group: "Datos", items: ["PostgreSQL", "MySQL", "SQLite", "MongoDB Atlas"] },
-    { group: "Sistemas", items: ["Linux (Ubuntu)", "Windows", "PowerShell", "Docker", "Git", "QA testing"] },
+    { group: "Sistemas", items: ["Linux", "Windows", "PowerShell", "Docker", "Git", "GitHub", "Vercel", "VS Code", "QA testing"] },
     { group: "Diseño", items: ["Photoshop", "Diseño gráfico"] },
     { group: "Defensa", items: ["Auditorías de seguridad", "Análisis de vulnerabilidades", "Gestión de activos y riesgos", "SIEM: Splunk y Chronicle", "Playbooks de respuesta a incidentes"] },
     { group: "Redes", items: ["Modelos TCP/IP y OSI", "Protocolos de red", "Firewalls", "VPN y proxies", "Ataques de red", "Hardening"] },
     { group: "Marcos", items: ["NIST CSF", "NIST RMF", "Tríada CIA", "8 dominios CISSP", "Principios OWASP", "CIS Controls", "MITRE ATT&CK", "ISO 27001"] },
+    { group: "IA", items: ["Claude Code" ] },
   ],
 
   experience: [

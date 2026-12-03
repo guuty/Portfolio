@@ -18,3 +18,179 @@ body {
   background: var(--color-ivory);
   color: var(--color-ink);
 }
+
+/* Letras del nombre: suben desde abajo al cargar la página */
+.letter {
+  display: inline-block;
+  transform: translateY(105%);
+  animation: rise 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation-delay: calc(var(--base) + var(--i) * 0.045s);
+}
+
+@keyframes rise {
+  to {
+    transform: translateY(0);
+  }
+}
+
+/* Accesibilidad: si la persona pidió menos movimiento, no animamos */
+@media (prefers-reduced-motion: reduce) {
+  .letter {
+    animation: none;
+    transform: none;
+  }
+}
+
+/* Aparece subiendo suave cuando entra en pantalla (lo activa <Reveal>) */
+.fade {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 1.1s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.fade.in {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fade {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+
+/* Títulos: cada línea sube desde abajo de una "ventana" invisible */
+.reveal-mask {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.1em;
+  margin-bottom: -0.1em;
+}
+
+.reveal-mask > span {
+  display: inline-block;
+  transform: translateY(105%);
+  transition: transform 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.in .reveal-mask > span {
+  transform: none;
+}
+
+/* Línea divisoria que se dibuja de izquierda a derecha */
+.reveal-line {
+  position: relative;
+}
+
+.reveal-line::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 1px;
+  background: var(--color-line);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 1.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-line.in::before {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-mask > span,
+  .reveal-line::before {
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Chips de skills: aparecen en cascada cuando su fila entra en pantalla */
+.chip {
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.3s,
+    color 0.3s;
+  transition-delay:
+    calc(0.25s + var(--i) * 0.06s),
+    calc(0.25s + var(--i) * 0.06s),
+    0s,
+    0s;
+}
+
+.in .chip {
+  opacity: 1;
+  transform: none;
+}
+
+.chip:hover {
+  background-color: var(--color-ink);
+  color: var(--color-ivory);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chip {
+    opacity: 1;
+    transform: none;
+    transition:
+      background-color 0.3s,
+      color 0.3s;
+  }
+}
+
+/* Tarjetas de proyecto: al pasar el mouse se "llenan" desde abajo */
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--color-ivory);
+  clip-path: inset(100% 0 0 0);
+  transition: clip-path 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card:hover::before,
+.card:focus-visible::before {
+  clip-path: inset(0);
+}
+
+.card > * {
+  position: relative; /* el contenido queda por encima del relleno */
+  transition: color 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card:hover > *,
+.card:focus-visible > * {
+  color: var(--color-ink);
+}
+
+/* El dibujo crece un poco y se invierte (blanco -> negro) */
+.card img {
+  transform: scale(0.96);
+  transition:
+    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card:hover img,
+.card:focus-visible img {
+  transform: scale(1);
+  filter: invert(1) brightness(0.92);
+}
+
+/* Tarjeta final: al revés (se llena de negro) */
+.card--end::before {
+  background: var(--color-ink);
+}
+
+.card--end:hover > *,
+.card--end:focus-visible > * {
+  color: var(--color-ivory);
+}
