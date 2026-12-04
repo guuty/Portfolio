@@ -55,8 +55,8 @@ export const profile: Profile = {
 
   about: {
     statement:
-      "Estudiante de ciberseguridad y técnico en programación, con experiencia real en auditorías de seguridad y QA de software. " +
-      "Escribo software pensando primero en cómo podría romperse, y protejo sistemas entendiendo cómo están construidos.",
+      "Construyo software seguro. Técnico en Programación especializándome en ciberseguridad: " +
+      "combino desarrollo, auditorías y testing para crear sistemas confiables.",
     facts: [
       ["Ubicación", "Argentina"],
       ["Formación", "Técnico en Programación · UTN Avellaneda, 2025"],
@@ -161,7 +161,7 @@ export const profile: Profile = {
   ],
 
   contact: {
-    headline: "Hablemos.",
+    headline: "Trabajemos juntos.",
     links: [
       { label: "Email", value: "gustavoleonelferreyra@gmail.com", url: "mailto:gustavoleonelferreyra@gmail.com" },
       { label: "LinkedIn", value: "in/gustavo-l-ferreyra", url: "https://www.linkedin.com/in/gustavo-l-ferreyra/" },

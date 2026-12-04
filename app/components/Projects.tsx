@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { profile } from "@/data/profile";
-import HorizontalScroll from "./HorizontalScroll";
+import Carousel from "./Carousel";
 import SectionLabel from "./SectionLabel";
 import SectionTitle from "./SectionTitle";
 
@@ -8,13 +8,13 @@ import SectionTitle from "./SectionTitle";
 const pad = (n: number) => String(n).padStart(2, "0");
 
 const cardClass =
-  "card relative flex h-[min(56svh,560px)] w-[clamp(280px,36vw,540px)] shrink-0 flex-col justify-between gap-4 overflow-hidden rounded-lg p-[clamp(20px,2.4vw,36px)] max-md:w-[78vw]";
+  "card relative flex snap-start h-[min(56svh,560px)] w-[clamp(280px,36vw,540px)] shrink-0 flex-col justify-between gap-4 overflow-hidden rounded-lg p-[clamp(20px,2.4vw,36px)] max-md:w-[78vw]";
 
 export default function Projects() {
   const github = profile.contact.links.find((link) => link.label === "GitHub");
 
   return (
-    <HorizontalScroll
+    <Carousel
       id="work"
       labelledBy="work-title"
       header={
@@ -83,6 +83,6 @@ export default function Projects() {
           </h3>
         </a>
       )}
-    </HorizontalScroll>
+    </Carousel>
   );
 }
